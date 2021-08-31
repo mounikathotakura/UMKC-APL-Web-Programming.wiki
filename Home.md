@@ -29,8 +29,6 @@ local repository, and sync it to the remote repository
 5. Created a wiki page 
 6. Created a branch for your repo and make a pull request
 7. Created an issue and describe your pull request
-8. Sync both local repositories with the source and documentation folders with the remote
-repository
 
 
 
